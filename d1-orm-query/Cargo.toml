@@ -1,0 +1,13 @@
+[package]
+name = "d1-orm-query"
+description = "Query / SET DSL for rust-d1-orm"
+keywords = ["wasm", "cloudflare", "d1", "orm", "workers"]
+categories = ["database", "wasm", "development-tools"]
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[lib]
+crate-type = ["rlib"]

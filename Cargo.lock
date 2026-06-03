@@ -49,6 +49,27 @@ dependencies = [
 ]
 
 [[package]]
+name = "d1-orm-engine"
+version = "0.1.1"
+dependencies = [
+ "d1-orm-query",
+ "serde",
+ "worker",
+]
+
+[[package]]
+name = "d1-orm-migration"
+version = "0.1.1"
+dependencies = [
+ "serde",
+ "worker",
+]
+
+[[package]]
+name = "d1-orm-query"
+version = "0.1.1"
+
+[[package]]
 name = "displaydoc"
 version = "0.2.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -363,10 +384,11 @@ dependencies = [
 
 [[package]]
 name = "rust-d1-orm"
-version = "0.0.1"
+version = "0.1.1"
 dependencies = [
- "serde",
- "worker",
+ "d1-orm-engine",
+ "d1-orm-migration",
+ "d1-orm-query",
 ]
 
 [[package]]
