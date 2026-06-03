@@ -1,5 +1,5 @@
 [package]
-name = "d1-orm"
+name = "rust-d1-orm"
 version = "0.0.1"
 edition = "2021"
 description = "Query builder / ORM for Cloudflare D1, targeting wasm32-unknown-unknown"
