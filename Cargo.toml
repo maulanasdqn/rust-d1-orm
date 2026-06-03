@@ -1,0 +1,17 @@
+[package]
+name = "d1-orm"
+version = "0.0.1"
+edition = "2021"
+description = "Query builder / ORM for Cloudflare D1, targeting wasm32-unknown-unknown"
+license = "MIT"
+repository = "https://github.com/maulanasdqn/rust-d1-orm"
+keywords = ["wasm", "cloudflare", "d1", "orm", "workers"]
+categories = ["database", "wasm", "development-tools"]
+authors = ["maulanasdqn <maulanasdqn@gmail.com>"]
+
+[lib]
+crate-type = ["rlib"]
+
+[dependencies]
+worker = { version = "0.4", features = ["d1"] }
+serde = { version = "1", features = ["derive"] }
